@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 4 — Warm & Cozy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Nunito Sans',sans-serif;
+    background:linear-gradient(160deg,#f3e3d0 0%,#e8c9a8 55%,#d9a679 100%);
+    min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px; color:#4a3526;
+  }
+  .card {
+    background:#fbf5ec; border-radius:24px; padding:44px 40px; max-width:510px; width:100%;
+    box-shadow:0 20px 50px rgba(120,80,45,.28); border:1px solid #ecdcc7;
+  }
+  .step { font-family:'Fraunces'; font-style:italic; font-size:16px; color:#a9744a; margin-bottom:16px; }
+  .progress { height:8px; background:#eeddc8; border-radius:999px; margin-bottom:30px; overflow:hidden; }
+  .progress span { display:block; height:100%; width:40%; background:linear-gradient(90deg,#c8895a,#a9744a); border-radius:999px; }
+  h1 { font-family:'Fraunces'; font-weight:600; font-size:29px; line-height:1.2; margin-bottom:30px; color:#3f2c1d; }
+  .opt {
+    display:flex; align-items:center; gap:14px; background:#fff;
+    border:1px solid #ecdcc7; border-radius:16px; padding:18px 20px; margin-bottom:13px;
+    font-size:17px; color:#5a4433; cursor:pointer; transition:.18s;
+  }
+  .opt:hover { background:#fdf0df; border-color:#d9a679; box-shadow:0 8px 18px rgba(169,116,74,.22); transform:translateY(-2px); }
+  .ic { width:30px; height:30px; flex:none; display:grid; place-items:center; font-size:20px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="step">Question two of five</div>
+    <div class="progress"><span></span></div>
+    <h1>It's finally the weekend. Where do we find you?</h1>
+    <div class="opt"><span class="ic">🏔️</span> Chasing something new and a little risky</div>
+    <div class="opt"><span class="ic">🌿</span> A quiet reset — walk, smoothie, early night</div>
+    <div class="opt"><span class="ic">💛</span> Wherever my people are</div>
+    <div class="opt"><span class="ic">✅</span> Getting things done, no fuss</div>
+  </div>
+</body>
+</html>

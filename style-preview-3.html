@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Style 3 — Bold & Dramatic</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600&display=swap');
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Space Grotesk',sans-serif; background:#0c0c0f; color:#fff;
+    min-height:100vh; display:flex; align-items:center; justify-content:center; padding:24px;
+  }
+  .card { max-width:540px; width:100%; }
+  .step { font-family:'Archivo Black'; font-size:13px; letter-spacing:.15em; color:#f5d90a; margin-bottom:18px; }
+  .progress { height:6px; background:#1e1e26; border-radius:0; margin-bottom:32px; }
+  .progress span { display:block; height:100%; width:40%; background:#f5d90a; }
+  h1 { font-family:'Archivo Black'; font-size:38px; line-height:1.02; text-transform:uppercase; margin-bottom:34px; }
+  .opt {
+    display:flex; align-items:center; gap:16px; background:#141419; border:2px solid #26262f;
+    padding:20px 22px; margin-bottom:12px; font-size:18px; font-weight:500; cursor:pointer; transition:.15s;
+  }
+  .opt:hover { background:#f5d90a; color:#0c0c0f; border-color:#f5d90a; transform:translateX(6px); }
+  .num { font-family:'Archivo Black'; font-size:20px; color:#f5d90a; }
+  .opt:hover .num { color:#0c0c0f; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="step">QUESTION 02 / 05</div>
+    <div class="progress"><span></span></div>
+    <h1>The weekend's here. Where do we find you?</h1>
+    <div class="opt"><span class="num">A</span> Chasing something new and a little risky</div>
+    <div class="opt"><span class="num">B</span> A quiet reset — walk, smoothie, early night</div>
+    <div class="opt"><span class="num">C</span> Wherever my people are</div>
+    <div class="opt"><span class="num">D</span> Getting things done, no fuss</div>
+  </div>
+</body>
+</html>
